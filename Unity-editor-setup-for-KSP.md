@@ -47,7 +47,7 @@ We will now need to setup a **special Gamedata folder**, which will be solely de
 - Copy a Gamedata folder from a clean KSP 1.12.5 installation, and paste it the location of your choice :  
 <img src="https://github.com/user-attachments/assets/42e4ff3a-49b2-43a7-a063-64e4a3138ab8" alt="Alt Text" width="800" height="400">  
   
-For ease of understanding, and to avoid future confusions in this guide, we will now refer to this Gamedata folder as **"UNITYGamedata"**  
+__-->__For ease of understanding, and to avoid future confusions in this guide, we will now refer to this Gamedata folder as **"UNITYGamedata"**  
 
 #### 4.2.1 Deleting not needed stuff
 
