@@ -69,7 +69,7 @@ This is done in seconds with ImageMagick :
 <img src="https://github.com/user-attachments/assets/41b16b61-ace6-499e-932f-da8766630453" alt="Alt Text" width="800" height="500">  
   
 - Let ImageMagick run, it will affect all folders and sub folder, so everything inside basically  
-- I personally delete all the .dds textures from the "UNITYGamedata" which aren't needed anymore, since I think it makes Unity slower on large Gamedatas, but 1. I'm not sure, and 2. this is an optional step.  
+- Personally, I then delete all the .dds textures from the "UNITYGamedata" which aren't needed anymore, since I think it makes Unity slower on large Gamedatas, but 1. I'm not sure, and 2. this is an optional step.  
   
 - If you ever wish to modify an IVA from a mod, simply add the mod folder to your "UNITYGamedata" folder, and repeat the steps 4.2.1 and 4.3 for this mod folder  
   
