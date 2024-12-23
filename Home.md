@@ -11,7 +11,6 @@ If you see mistakes, errors / other, or have suggestions or additions for this w
 * [Unity editor setup for KSP](#Unity-editor-setup-for-KSP)
 * [Useful links and resources](#Useful-links-and-resources)
 <br/>
-<br/>
 
 ## Terminology
 IVA : Intra-Vehicular Activity, refers to the actual action of being in first-person view in the internal space, but it is also always used to refer to the internal models + their props themselves (the entire thing)  
