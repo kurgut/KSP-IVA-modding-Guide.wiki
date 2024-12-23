@@ -1,6 +1,14 @@
 placeholder, to come  
+<br/>
 Modeling  
 blender setup  
+.mu
+Internal space orientation VS parts
+layers
+apply scale
+clear inverse
+import/export
+MbD
 internals  
 props  
 cfgs and mod folder structure  
