@@ -11,6 +11,8 @@ import/export
 MbD  
 internals  
 props  
+Internal modules  
+part modules  
 cfgs and mod folder structure  
 RPM  
 MAS  
