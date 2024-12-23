@@ -8,8 +8,8 @@ Alternatively, you can join my KSP discord server and ask your questions there :
 
 # Table of Contents
 * [Terminology](#Terminology)
-* [Creating your own IVAs](Creating-your-own-IVAs)
 * [Modifying existing IVAs](Modifying-existing-IVAs)
+* [Creating your own IVAs](Creating-your-own-IVAs)
 * [Unity editor setup for KSP](Unity-editor-setup-for-KSP)
 * [Useful links and resources](Useful-links-and-resources)
 <br/>
