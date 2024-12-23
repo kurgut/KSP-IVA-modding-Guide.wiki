@@ -16,9 +16,9 @@ Alternatively, you can join my KSP discord server and ask your questions there :
 <br/>
 
 ## Terminology
-IVA : Intra-Vehicular Activity, refers to the actual action of being in first-person view in the internal space, but it is also always used to refer to the internal models + their props themselves (the entire thing)  
-Internal : the internal model .mu, often found in the /Spaces folder in mods  
-Prop : object placed in the internal through Unity Editor (99.9% of the time), that the player interacts with, or not (decorative). Usually found in /Props folder, in mods    
-RPM : Raster Prop Monitor mod  
-MAS : MoardV Avionics Systems mod  
+__IVA__ : Intra-Vehicular Activity, refers to the actual action of being in first-person view in the internal space, but it is also always used to refer to the internal models + their props themselves (the entire thing)  
+__Internal__ : the internal model .mu, often found in the /Spaces folder in mods  
+__Prop__ : object placed in the internal through Unity Editor (99.9% of the time), that the player interacts with, or not (decorative). Usually found in /Props folder, in mods    
+__RPM__ : Raster Prop Monitor mod  
+__MAS__ : MoardV Avionics Systems mod  
 
