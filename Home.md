@@ -12,6 +12,31 @@ If you see mistakes, errors / other, or have suggestions or additions for this w
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Terminology
 
 
