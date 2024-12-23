@@ -7,11 +7,11 @@ Alternatively, you can join my KSP discord server and ask your questions there :
 <br/>
 
 # Table of Contents
-* [Terminology](#Terminology)
-* [Modifying existing IVAs](Modifying-existing-IVAs)
-* [Creating your own IVAs](Creating-your-own-IVAs)
-* [Unity editor setup for KSP](Unity-editor-setup-for-KSP)
-* [Useful links and resources](Useful-links-and-resources)
+* [__Terminology__](#Terminology)
+* [__Modifying existing IVAs__](Modifying-existing-IVAs)
+* [__Creating your own IVAs__](Creating-your-own-IVAs)
+* [__Unity editor setup for KSP__](Unity-editor-setup-for-KSP)
+* [__Useful links and resources__](Useful-links-and-resources)
 <br/>
 
 ## Terminology
