@@ -9,35 +9,11 @@ If you see mistakes, errors / other, or have suggestions or additions for this w
 * [What is RP-1?](#what-is-rp-?)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### Terminology
 
-
+IVA : Intra-Vehicular Activity, refers to the actual action of being in first-person view in the internal space, but it is also always used to refer to the internals + their props (the entire thing) themselves  
+Internal : the internal model .mu, often found in the /Spaces folder in mods  
+Prop : object placed in the internal through Unity Editor (99.9% of the time), that the player interacts with, or not (decorative)  
+RPM : Raster Prop Monitor mod  
+MAS : MoardV Avionics Systems mod  
 
