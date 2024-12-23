@@ -27,4 +27,11 @@ Once you're done with your changes, or if you want to check how it looks in KSP 
 - You can then copy the exported cfg from the "UNITYGamedata" to your normal KSP installation and test your changes  
 
 <br/>
+
+## 3. [Temporary stuff] Related tools 
+- Better KSP Part Tools for IVA modding : https://forum.kerbalspaceprogram.com/topic/208525-starilex-nightstar-better-ksparttools-for-ivas/
+- Unity Align Tool : https://github.com/litefeel/Unity-AlignTools  
+
+<br/>
+<br/>
 [to come maybe : cfg and MM patching to not overwrite stuff]
