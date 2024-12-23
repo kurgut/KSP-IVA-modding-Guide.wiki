@@ -1,13 +1,13 @@
 To modify an existing IVA, and by that I mean adding, removing props, or their layout in the internal model, you need to import the internal in the Unity Editor, make your edits, and export it. All the steps are detailed below.  
 <br/>
-If you didn't do it already, you will first need to have the Unity editor set up for KSP --> [__Unity editor setup for KSP__](Unity-editor-setup-for-KSP)  
+__-->If you didn't do it already, you will first need to have the Unity editor set up for KSP -->__ [__Unity editor setup for KSP__](Unity-editor-setup-for-KSP)  
 <br/>
 <br/>
 ## 1. Editing your IVA
 - Spawn the IVA you want to modify. For this example guide, we will choose the `mk1pod_IVA`, the internal for the Mk1 Command Pod  
 - Note that the props and spaces listed in Part Tools window are displayed following the folder hierarchy, and in alphabetical order  
 
-### 1.1 Unity editing guide and tips  
+### 1.1 Unity editing tips  
 to come  
   
 <br/>
