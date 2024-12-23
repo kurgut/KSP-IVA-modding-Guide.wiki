@@ -79,7 +79,14 @@ This is done in seconds with ImageMagick :
 - From the Unity top menu bar, select **Tools** > **KSP Part Tools**
 - In the Part Tools window that appeared, select "**Set Data Dir**", then select the location of your "UNITYGamedata" folder  
 ![Screenshot 2024-12-23 170118](https://github.com/user-attachments/assets/a47de345-a038-4e04-88d2-0abd162ab30e)  
-- The Part Tools window should now be populated with the **Spaces** and **Props** sub windows, from which you can spawn internals and props, and start working on your IVA !  
+- The Part Tools window should now be populated with the **Spaces** and **Props** sub windows, from which you can spawn internals and props  
+<img src="https://github.com/user-attachments/assets/d5f62f54-0e35-498c-bc1f-f433c975ac0b" alt="Alt Text" width="800" height="510">  
+  
+<br/>
+<br/>
+  
+You can now start working on your IVA !
+__-->__ [__Modifying existing IVAs__](Modifying-existing-IVAs)
 
 
 
