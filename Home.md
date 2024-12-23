@@ -21,5 +21,7 @@ __Internal__ : the internal model .mu, often found in the /Spaces folder, in mod
 __Prop__ : object placed in the internal through the Unity Editor (99.9% of the time), that the player interacts with, or not (decorative). Usually found in /Props folder, in mods    
 __RPM__ : Raster Prop Monitor mod  
 __MAS__ : MoardV Avionics Systems mod  
-__"UNITYGamedata"__ : This is a term only valid in this wiki guide, for ease of understanding and to avoid confusions. It refers to the Gamedata folder you need to setup, to use with Unity, see [__4.2 KSP Gamedata setup for Unity__](42-ksp-gamedata-setup-for-unity)
+__"UNITYGamedata"__ : This is a term only valid in this wiki guide, for ease of understanding and to avoid confusions. It refers to the Gamedata folder you need to setup, to use with Unity, see [__4.2 KSP Gamedata setup for Unity__](https://github.com/kurgut/KSP-IVA-modding-Guide/wiki/Unity-editor-setup-for-KSP#42-ksp-gamedata-setup-for-unity)
+
+
 
