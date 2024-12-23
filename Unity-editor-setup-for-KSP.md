@@ -18,7 +18,7 @@ It is good rule of thumb to use [__7zip__](https://www.7-zip.fr/download.html) t
 - go to the [__Unity download archive__](https://unity3d.com/get-unity/download/archive), navigate to the **2019.4.18f1 version**, download it, and run the installer.  
 - Note the installed location of Unity
 - open Unity Hub, select **Installs** from left menu, then select **Locate**, then specify the installed location of Unity. Notice that the list should show “2019.4.18f1”
-- Select **New Project**, then **3D Core**. **Name** your project and choose its **location**. Then select **Create Project**.
+- Select **New Project**, then **3D Core**. **Name** your project and choose its **location**. Then select **Create Project** and Unity will open  
 <img src="https://github.com/user-attachments/assets/cebaf90d-e99c-463c-b188-7d52fdefeccd" alt="Alt Text" width="712" height="400">  
 
 <br/>
@@ -34,17 +34,57 @@ It is good rule of thumb to use [__7zip__](https://www.7-zip.fr/download.html) t
 <br/>
 
 ## 4. Unity Configuration Part 2 - KSP Gamedata setup
-We will now need to setup a special Gamedata folder, which will be solely dedicated to use within Unity, to modify IVAs.  
+### 4.1 ImageMagick
+First we will need to install ImageMagick.  
+- Download it from here : https://imagemagick.org/script/download.php  
+- Run the ImageMagick installer
+- If the installer offers you an option to do something  like, “Add application to your system path”, select that option  
+  
+  
+### 4.2 KSP Gamedata setup for Unity
+
+We will now need to setup a **special Gamedata folder**, which will be solely dedicated to use within Unity, to modify IVAs.  
 - Copy a Gamedata folder from a clean KSP 1.12.5 installation, and paste it the location of your choice :  
 <img src="https://github.com/user-attachments/assets/42e4ff3a-49b2-43a7-a063-64e4a3138ab8" alt="Alt Text" width="800" height="400">  
   
-- Inside its /Squad folder, delete everything except the /Spaces and /Props folder.  
-If you have the DLCs, do the same for the same for the SquadExpansion/MakingHistory/ folder.  
-You can simply delete the Serenity folder (Breaking Ground DLC), since it doesn't have any props or internals.  
+For ease of understanding, and to avoid future confusions in this guide, we will now refer to this Gamedata folder as **UNITYGamedata**  
+
+#### 4.2.1 Deleting not needed stuff
+
+- Inside its /Squad folder, delete everything except the **/Spaces** and **/Props** folder.  
+If you have the DLCs, do the same for the SquadExpansion/MakingHistory/ folder.  
+You can simply delete the SquadExpansion/Serenity folder (Breaking Ground DLC), since it doesn't have any props or internals.  
 You should now have this :  
 <img src="https://github.com/user-attachments/assets/1e7ae62f-5973-4b46-a6e2-225d6564ce62" alt="Alt Text" width="800" height="400">  
+
   
-- aze
+### 4.3 Conversion from .dds to .png
+To have textures correctly displayed in Unity, we now need to convert all the .dds textures present in the "UNITYGamedata" folder to .png  
+This is done in seconds with ImageMagick :  
+- Open File Explorer, and navigate to your "UNITYGamedata" folder  
+- In the File Explorer address bar, type CMD to get a command prompt window  
+- Copy and paste the following into the command prompt window, then execute it by hitting Enter.  
+`FOR /R %f IN (*.dds) DO magick mogrify -verbose -flip -format png "%f"`
+
+<img src="https://github.com/user-attachments/assets/41b16b61-ace6-499e-932f-da8766630453" alt="Alt Text" width="800" height="500">  
+  
+- Let ImageMagick run, it will affect all folders and sub folder, so everything inside basically  
+- I personally delete all the .dds textures from the "UNITYGamedata" which aren't needed anymore, since I think it makes Unity slower on large Gamedatas, but 1. I'm not sure, and 2. this is an optional step.  
+  
+- If you ever wish to modify an IVA from a mod, simply add the mod folder to your "UNITYGamedata" folder, and repeat the steps 4.2.1 and 4.3 for this mod folder  
+  
+<br/>
+  
+## 4. Unity Configuration Part 3 - Part Tools
+- From the Unity top menu bar, select **Tools** > **KSP Part Tools**
+- In the Part Tools window that appeared, select "**Set Data Dir**", then select the location of your "UNITYGamedata" folder  
+![Screenshot 2024-12-23 170118](https://github.com/user-attachments/assets/a47de345-a038-4e04-88d2-0abd162ab30e)  
+- The Part Tools window should now be populated with the **Spaces** and **Props** sub windows, from which you can spawn internals and props, and start working on your IVA !  
+
+
+
+
+
 
 
 
